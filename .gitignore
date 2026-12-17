@@ -11,3 +11,9 @@ desktop.ini
 *.tmp
 *.temp
 *.swp
+
+# Secrets & env
+.env
+.env.*
+*.pem
+*.key

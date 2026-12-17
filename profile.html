@@ -1,125 +1,729 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Student Profile</title>
-       <link rel="stylesheet" href="profile.css">
- 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chandan B K — B.E. Computer Science & Engineering student at P.E.S. College of Engineering, Mandya. Full-stack software, IoT telemetry, and applied AI portfolio & resume.">
+    <title>Chandan B K | CSE Undergraduate — Full-Stack, IoT & Applied AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="profile.css">
 </head>
 <body>
-    
-    <h1><center>Profile Information</center></h1>
+    <header class="site-header">
+        <div class="section-shell navbar">
+            <a class="brand" href="#top">
+                <span class="brand-mark">CBK</span>
+                <span>Chandan B K</span>
+            </a>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#hackathons">Hackathons</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-cta" href="resume.html">ATS Resume</a>
+            </nav>
+        </div>
+    </header>
 
-    <nav>
-        <table>
-            <tr>
-                <td><a href="#student-information">Student Information</a></td>
-                <td><a href="#about">About Me</a></td>
-                <td><a href="#skills">Skills</a></td>
-                <td><a href="#projects">Projects</a></td>
-                <td><a href="#education">Education</a></td>
-                <td><a href="#contact">Contact</a></td>
-            </tr>
-        </table>
-    </nav>
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero-band">
+            <div class="section-shell hero">
+                <div class="hero-copy">
+                    <span class="hero-badge js-hero">
+                        <span class="status-dot"></span>
+                        B.E. CSE · 2nd Year (3rd Semester) · PESCE Mandya
+                    </span>
+                    <h1 class="js-hero">
+                        Building resilient <em>full-stack, IoT &amp; applied AI</em> systems.
+                    </h1>
+                    <p class="hero-text js-hero">
+                        I am Chandan B K, a Computer Science and Engineering undergraduate at P.E.S. College of Engineering, Mandya. I engineer end-to-end systems connecting deterministic backends, embedded ESP32/MQTT telemetry, geospatial maps, and human-in-the-loop AI.
+                    </p>
+                    <div class="hero-meta-line js-hero">
+                        <span>Mandya, Karnataka, India</span>
+                        <span>•</span>
+                        <span>2nd Sem SGPA: <strong>8.15</strong></span>
+                        <span>•</span>
+                        <span>Updated <strong>December 2026</strong></span>
+                    </div>
+                    <div class="hero-actions js-hero">
+                        <a class="button button-primary" href="Chandan_B_K_Resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume (PDF)</a>
+                        <a class="button button-secondary" href="resume.html">Interactive Resume View</a>
+                        <a class="button button-quiet" href="https://github.com/chandan-bk" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </div>
 
-    <main>
-        <h2 id="student-information">Student Information</h2>
-        <img
-            src="profile-picture.jpeg"
-            alt="Profile Picture"
-            width="150"
-            height="150">
-        <p><strong>Name:</strong> Chandan B K</p>
-        <p><strong>Department:</strong> Computer Science and Engineering</p>
-        <p><strong>College:</strong> P.E.S. College of Engineering, Mandya</p>
-        <p><strong>Year:</strong> 2nd Year B.E</p>
-        <p><strong>Semester:</strong> 3rd Semester</p>
+                <div class="hero-visual js-hero-visual">
+                    <div class="portrait-frame">
+                        <img src="profile-picture.jpeg" alt="Chandan B K formal portrait">
+                    </div>
+                    <div class="availability-card">
+                        <span class="status-dot"></span>
+                        <strong>Open to Internships &amp; Engineering Teams</strong><br>
+                        Full-Stack Web · IoT Telemetry · Applied AI
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <h2 id="about">About Me</h2>
-        <p>
-            My name is Chandan B K. I am a second-year Computer Science student at P.E.S. College of
-            Engineering, Mandya.
-        </p>
+        <!-- Quick Facts -->
+        <section class="quick-facts-band" aria-label="Academic and project highlights">
+            <div class="section-shell quick-facts">
+                <div class="fact js-fact">
+                    <strong>8.15</strong>
+                    <span>2nd Sem SGPA (PESCE)</span>
+                </div>
+                <div class="fact js-fact">
+                    <strong>9+</strong>
+                    <span>Full-Stack &amp; IoT Systems</span>
+                </div>
+                <div class="fact js-fact">
+                    <strong>5</strong>
+                    <span>Hackathon Builds (2026)</span>
+                </div>
+                <div class="fact js-fact">
+                    <strong>3rd Sem</strong>
+                    <span>B.E. CSE · Class of 2029</span>
+                </div>
+            </div>
+        </section>
 
-        <h2 id="skills">Skills</h2>
-        <table border="1">
-            <tr>
-                <th>Skill</th>
-                <th>Proficiency</th>
-            </tr>
-            <tr>
-                <td>C Programming</td>
-                <td>Intermediate</td>
-            </tr>
-            <tr>
-                <td>Python</td>
-                <td>Intermediate</td>
-            </tr>
-            <tr>
-                <td>JavaScript</td>
-                <td>Beginner</td>
-            </tr>
-            <tr>
-                <td>Java</td>
-                <td>Beginner</td>
-            </tr>
-        </table>
+        <!-- About -->
+        <section id="about" class="content-section">
+            <div class="section-shell split-layout">
+                <div>
+                    <span class="eyebrow">01 / Profile</span>
+                    <h2>Engineering with <em>clarity &amp; accountability.</em></h2>
+                    <div class="snapshot-card js-reveal">
+                        <h3>Academic &amp; Career Snapshot</h3>
+                        <ul class="snapshot-list">
+                            <li><strong>Institution:</strong> P.E.S. College of Engineering (PESCE), Mandya</li>
+                            <li><strong>Program:</strong> B.E. Computer Science &amp; Engineering (VTU Autonomous)</li>
+                            <li><strong>Current Standing:</strong> 2nd Year, 3rd Semester (2025 – 2029)</li>
+                            <li><strong>Core Coursework:</strong> Data Structures &amp; Algorithms, OOP with Java, C Programming, Digital Systems</li>
+                        </ul>
+                    </div>
+                </div>
 
-        <h2 id="projects">Projects</h2>
-        <table border="1">
-            <tr>
-                <th>Project Name</th>
-                <th>Link</th>
-            </tr>
-            <tr>
-                <td>TabletTime</td>
-                <td><a href="https://maxengine.me" target="_blank" rel="noopener noreferrer">View Project</a></td>
-            </tr>
-            <tr>
-                <td>Marine Pollution Monitor</td>
-                <td><a href="https://onyx-trust-62911092.figma.site/monitoring" target="_blank" rel="noopener noreferrer">View Project</a></td>
-            </tr>
-            <tr>
-                <td>QueueBite(prototype)</td>
-                <td><a href="https://chandan-bk.github.io/queuebite/" target="_blank" rel="noopener noreferrer">View Project</a></td>
-            </tr>
-        </table>
+                <div class="about-copy js-reveal">
+                    <p class="lead">
+                        From low-level C and ESP32 hardware telemetry to multi-service Next.js, FastAPI, and ML architectures, I focus on systems that stay reliable under real-world constraints.
+                    </p>
+                    <p>
+                        Across recent hackathons and engineering capstones, I have built deterministic misinformation verification graphs with cross-lingual Kannada/English matching, SCADA-grade sewer gas monitoring dashboards, offline-first DuckDB-WASM logistics tools, and time-series energy intelligence platforms.
+                    </p>
+                    <p>
+                        My design philosophy separates deterministic safety and verification rules from AI assistance—ensuring transparent, auditable outputs where humans always remain in control.
+                    </p>
+                    <div class="interest-list">
+                        <span>Full-Stack Web Engineering</span>
+                        <span>Real-Time IoT &amp; MQTT</span>
+                        <span>Applied AI &amp; NLP</span>
+                        <span>Offline-First &amp; Geospatial</span>
+                        <span>Deterministic Verification</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <h2 id="education">Education</h2>
-        <p>
-            I am currently pursuing a Bachelor of Engineering degree in Computer Science and Engineering.
-        </p>
-        <table border="1">
-            <tr>
-                <th>Qualification</th>
-                <th>Institution</th>
-                <th>Performance</th>
-            </tr>
-            <tr>
-                <td>B.E. - 2nd Semester</td>
-                <td>P.E.S. College of Engineering, Mandya</td>
-                <td>SGPA: 8.15</td>
-            </tr>
-            <tr>
-                <td>B.E. - 1st Semester</td>
-                <td>P.E.S. College of Engineering, Mandya</td>        
-                <td>SGPA: 7.6</td>
-            </tr>
-            <tr>
-                <td>Class 12</td>
-                <td>Jawahar Navodaya Vidyalaya, Mandya</td>
-                <td>Percentage: 80.4%</td>
-            </tr>
-            <tr>
-                <td>Class 10</td>
-                <td>Jawahar Navodaya Vidyalaya, Mandya</td>
-                <td>Percentage: 94.6%</td>
-            </tr>
-        </table>
+        <!-- Technical Skills -->
+        <section id="skills" class="content-section section-divider">
+            <div class="section-shell">
+                <div class="section-heading-wide">
+                    <div>
+                        <span class="eyebrow">02 / Technical Stack</span>
+                        <h2>Core capabilities across the <em>stack.</em></h2>
+                    </div>
+                    <p class="section-note">
+                        Tools and frameworks applied across production prototypes, academic coursework, and competitive hackathons through December 2026.
+                    </p>
+                </div>
 
-        <h2 id="contact">Contact</h2>
-        <p>Email: chandanbk2305@gmail.com</p>
-        <a class="button button-primary" href="mailto:chandanbk2305@gmail.com">Contact Me</a>
+                <div class="skills-grid">
+                    <article class="skill-card featured-skill js-skill">
+                        <div class="skill-topline">
+                            <span>01</span>
+                            <span>Core Languages</span>
+                        </div>
+                        <h3>Programming</h3>
+                        <p>Strong foundation in algorithmic problem solving, typed web systems, and backend services.</p>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>TypeScript</span>
+                            <span>JavaScript</span>
+                            <span>C</span>
+                            <span>Java (OOP)</span>
+                            <span>SQL</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card js-skill">
+                        <div class="skill-topline">
+                            <span>02</span>
+                            <span>Interfaces &amp; Viz</span>
+                        </div>
+                        <h3>Frontend &amp; 3D</h3>
+                        <p>Responsive dashboards, geospatial maps, real-time charts, node graphs, and WebGL scenes.</p>
+                        <div class="skill-tags">
+                            <span>React</span>
+                            <span>Next.js</span>
+                            <span>Tailwind CSS</span>
+                            <span>Three.js</span>
+                            <span>Leaflet</span>
+                            <span>Recharts</span>
+                            <span>React Flow</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card js-skill">
+                        <div class="skill-topline">
+                            <span>03</span>
+                            <span>APIs &amp; Persistence</span>
+                        </div>
+                        <h3>Backend &amp; Data</h3>
+                        <p>REST &amp; WebSocket services, role-based access control, time-series telemetry, and edge SQL.</p>
+                        <div class="skill-tags">
+                            <span>FastAPI</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>Socket.IO</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
+                            <span>MongoDB</span>
+                            <span>DuckDB-WASM</span>
+                            <span>SQLite</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card js-skill">
+                        <div class="skill-topline">
+                            <span>04</span>
+                            <span>Hardware &amp; ML</span>
+                        </div>
+                        <h3>IoT &amp; Applied AI</h3>
+                        <p>Embedded telemetry pipelines, anomaly detection, multilingual embeddings, and containerization.</p>
+                        <div class="skill-tags">
+                            <span>ESP32 / Arduino</span>
+                            <span>MQTT</span>
+                            <span>WebSerial</span>
+                            <span>Gemini AI</span>
+                            <span>Scikit-Learn</span>
+                            <span>SBERT</span>
+                            <span>NetworkX</span>
+                            <span>Docker</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="content-section section-divider">
+            <div class="section-shell">
+                <div class="section-heading-wide">
+                    <div>
+                        <span class="eyebrow">03 / Engineering Portfolio</span>
+                        <h2>Selected <em>projects &amp; systems.</em></h2>
+                    </div>
+                    <p class="section-note">
+                        Filter by domain to inspect full-stack web apps, applied AI verification tools, and IoT hardware/simulation platforms.
+                    </p>
+                </div>
+
+                <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                    <button class="filter-btn active" type="button" data-filter="all">All Projects (9)</button>
+                    <button class="filter-btn" type="button" data-filter="ai">AI &amp; Verification</button>
+                    <button class="filter-btn" type="button" data-filter="iot">IoT &amp; Simulation</button>
+                    <button class="filter-btn" type="button" data-filter="civic">Civic &amp; Web Platforms</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- 1. TruthGraph / ForwardGraph -->
+                    <article class="project-card project-card-dark js-project" data-category="ai">
+                        <div class="project-header">
+                            <span class="project-number">01</span>
+                            <span class="project-date">Dec 2026</span>
+                        </div>
+                        <p class="project-type">HACKFIZZ 1.0 &amp; Frozen Ideas</p>
+                        <h3>TruthGraph / ForwardGraph</h3>
+                        <p class="project-desc">
+                            Deterministic mutation-aware digital evidence &amp; public notice auditor. Detects date, fee, and phishing URL mutations across WhatsApp forwards, builds NetworkX lineage graphs, and generates bilingual (English &amp; Kannada) counter-notices with Indic SBERT matching.
+                        </p>
+                        <div class="project-tags">
+                            <span>FastAPI</span>
+                            <span>Next.js</span>
+                            <span>Indic SBERT</span>
+                            <span>NetworkX</span>
+                            <span>React Flow</span>
+                            <span>Gemini AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/forwardgraph" target="_blank" rel="noopener noreferrer">ForwardGraph Repo ↗</a>
+                            <a href="https://github.com/chandan-bk/TruthGraph" target="_blank" rel="noopener noreferrer">TruthGraph Repo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 2. SewerGuard -->
+                    <article class="project-card js-project" data-category="iot">
+                        <div class="project-header">
+                            <span class="project-number">02</span>
+                            <span class="project-date">Dec 2026</span>
+                        </div>
+                        <p class="project-type">IGNITE 2.0 · IoT SCADA</p>
+                        <h3>SewerGuard (PipeWay Scout)</h3>
+                        <p class="project-desc">
+                            SCADA-inspired robotic sewer inspection &amp; hazard monitoring platform for ESP32/Arduino rovers with H₂S, CH₄, and CO gas telemetry. Isolates Simulation vs. Live Hardware pipelines and enforces deterministic safety thresholds over MQTT &amp; WebSockets.
+                        </p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>FastAPI</span>
+                            <span>Mosquitto MQTT</span>
+                            <span>PostgreSQL</span>
+                            <span>ESP32</span>
+                            <span>Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/SewerGuard" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 3. CivicSignal -->
+                    <article class="project-card project-card-accent js-project" data-category="civic ai">
+                        <div class="project-header">
+                            <span class="project-number">03</span>
+                            <span class="project-date">Dec 2026</span>
+                        </div>
+                        <p class="project-type">Civic Intelligence Platform</p>
+                        <h3>CivicSignal</h3>
+                        <p class="project-desc">
+                            AI-powered urban issue management featuring a 4-step citizen reporting flow, Gemini multimodal severity scoring with manual authority overrides, Haversine + text duplicate detection, and a clustered OpenStreetMap command center.
+                        </p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Supabase RLS</span>
+                            <span>Gemini AI</span>
+                            <span>Leaflet</span>
+                            <span>Recharts</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/CivicSignal" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 4. WattWise -->
+                    <article class="project-card js-project" data-category="ai civic">
+                        <div class="project-header">
+                            <span class="project-number">04</span>
+                            <span class="project-date">Dec 2026</span>
+                        </div>
+                        <p class="project-type">Energy &amp; ML Analytics</p>
+                        <h3>WattWise</h3>
+                        <p class="project-desc">
+                            Smart electricity consumption &amp; power-quality intelligence platform. Combines NILM appliance disaggregation, Python IsolationForest night phantom-load detection, BESCOM tariff slab modeling, What-If simulators, and PDF audit exports.
+                        </p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Express</span>
+                            <span>Socket.IO</span>
+                            <span>MongoDB</span>
+                            <span>FastAPI</span>
+                            <span>Scikit-Learn</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/wattwise" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 5. VajraOps -->
+                    <article class="project-card js-project" data-category="iot civic">
+                        <div class="project-header">
+                            <span class="project-number">05</span>
+                            <span class="project-date">Dec 2026</span>
+                        </div>
+                        <p class="project-type">ANVESH Hackathon · PESCE</p>
+                        <h3>VajraOps</h3>
+                        <p class="project-desc">
+                            Resilient offline-first tactical corridor command &amp; logistics platform engineered for degraded connectivity. Runs in-browser SQL analytics via DuckDB-WASM, IndexedDB driver sync, WebSerial hardware bridging, and acoustic telemetry views.
+                        </p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>DuckDB-WASM</span>
+                            <span>IndexedDB</span>
+                            <span>WebSerial</span>
+                            <span>Leaflet</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/VajraOps" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 6. Monza F1 IoT Sim -->
+                    <article class="project-card js-project" data-category="iot ai">
+                        <div class="project-header">
+                            <span class="project-number">06</span>
+                            <span class="project-date">Nov 2026</span>
+                        </div>
+                        <p class="project-type">3D WebGL &amp; Edge Telemetry</p>
+                        <h3>Monza F1 IoT Race Simulator</h3>
+                        <p class="project-desc">
+                            Interactive 3D Formula 1 race-engineering simulator of Autodromo Nazionale Monza streaming 20 Hz synchronous IoT telemetry over WebSockets, paired with an Explainable AI Race Engineer and What-If Strategy Lab.
+                        </p>
+                        <div class="project-tags">
+                            <span>Three.js</span>
+                            <span>JavaScript</span>
+                            <span>WebSockets</span>
+                            <span>20Hz Telemetry</span>
+                            <span>Explainable AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/monza-f1-iot-sim-visual-upgrade" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 7. AICTE OneView -->
+                    <article class="project-card js-project" data-category="civic">
+                        <div class="project-header">
+                            <span class="project-number">07</span>
+                            <span class="project-date">Oct 2026</span>
+                        </div>
+                        <p class="project-type">Smart India Hackathon 2026</p>
+                        <h3>AICTE OneView (Samanvay)</h3>
+                        <p class="project-desc">
+                            Intelligent institution complaint monitoring and inter-bureau coordination overlay. Resolves cases to unified AICTE Permanent IDs, detects 3-level bureau overlaps, and provides pre-action conflict warnings.
+                        </p>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>React</span>
+                            <span>CSV Ingestion</span>
+                            <span>Overlap Engine</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://chandan-bk.github.io/aicte-oneview/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 8. EcoCycle -->
+                    <article class="project-card js-project" data-category="civic">
+                        <div class="project-header">
+                            <span class="project-number">08</span>
+                            <span class="project-date">Oct 2026</span>
+                        </div>
+                        <p class="project-type">Sustainability Web App</p>
+                        <h3>EcoCycle</h3>
+                        <p class="project-desc">
+                            Full-stack e-waste doorstep pickup scheduler and certified dismantling recycler locator built to streamline responsible electronic waste disposal with interactive maps and analytics.
+                        </p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>Supabase</span>
+                            <span>Leaflet</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ecocycle-beryl.vercel.app/" target="_blank" rel="noopener noreferrer">Live on Vercel ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 9. CitySense & TabletTime -->
+                    <article class="project-card js-project" data-category="iot">
+                        <div class="project-header">
+                            <span class="project-number">09</span>
+                            <span class="project-date">Sep – Nov 2026</span>
+                        </div>
+                        <p class="project-type">IoT Digital Twin &amp; Embedded</p>
+                        <h3>CitySense &amp; TabletTime</h3>
+                        <p class="project-desc">
+                            CitySense models a 76-probe smart traffic &amp; air-quality corridor with fault-tolerant edge control (SFTC &amp; AQASC); TabletTime pairs a cloud reminder UI with ESP32 hardware automation for timely medication dispensing.
+                        </p>
+                        <div class="project-tags">
+                            <span>ESP32</span>
+                            <span>MQTT</span>
+                            <span>Supabase</span>
+                            <span>IoT Digital Twin</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/chandan-bk/citysense-iot-traffic-corridor" target="_blank" rel="noopener noreferrer">CitySense Repo ↗</a>
+                            <a href="https://github.com/chandan-bk/automatic-medicine-remainder-dispenser" target="_blank" rel="noopener noreferrer">TabletTime Repo ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hackathons -->
+        <section id="hackathons" class="content-section section-divider">
+            <div class="section-shell">
+                <div class="section-heading-wide">
+                    <div>
+                        <span class="eyebrow">04 / Hackathons &amp; Innovation</span>
+                        <h2>Rapid prototyping under <em>real deadlines.</em></h2>
+                    </div>
+                    <p class="section-note">
+                        Five competitive hackathons and open-innovation tracks completed between October and December 2026.
+                    </p>
+                </div>
+
+                <div class="hackathon-grid">
+                    <article class="hackathon-card js-hack">
+                        <span class="hackathon-event">HACKFIZZ 1.0 · Dec 2026</span>
+                        <h3>TruthGraph</h3>
+                        <p>Built a full-stack forensic investigation workspace with live WhatsApp webhooks, multi-version diffing, and NetworkX lineage visualization.</p>
+                    </article>
+
+                    <article class="hackathon-card js-hack">
+                        <span class="hackathon-event">THE FROZEN IDEAS · PESCE &amp; ISTE</span>
+                        <h3>ForwardGraph</h3>
+                        <p>Engineered a cross-lingual EN/Kannada misinformation verification engine under the Open Innovation track.</p>
+                    </article>
+
+                    <article class="hackathon-card js-hack">
+                        <span class="hackathon-event">IGNITE 2.0 · Dec 2026</span>
+                        <h3>SewerGuard</h3>
+                        <p>Delivered a SCADA command center and ESP32 robotic hazard monitoring platform for confined-space gas detection.</p>
+                    </article>
+
+                    <article class="hackathon-card js-hack">
+                        <span class="hackathon-event">ANVESH Hackathon · PESCE Mandya</span>
+                        <h3>VajraOps</h3>
+                        <p>Architected an offline-first tactical corridor logistics tool using in-browser DuckDB-WASM and WebSerial hardware sync.</p>
+                    </article>
+
+                    <article class="hackathon-card js-hack">
+                        <span class="hackathon-event">Smart India Hackathon 2026</span>
+                        <h3>AICTE OneView</h3>
+                        <p>Designed an inter-bureau complaint overlap detection overlay for multi-department regulatory coordination.</p>
+                    </article>
+
+                    <article class="hackathon-card js-hack">
+                        <span class="hackathon-event">Academic Lab · Sem 1–3</span>
+                        <h3>DSA &amp; OOP Foundations</h3>
+                        <p>Implemented C open-ended experiments, Java OOP AATs, and Data Structures maze-solving algorithms at PESCE Mandya.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="content-section section-divider">
+            <div class="section-shell split-layout">
+                <div>
+                    <span class="eyebrow">05 / Education</span>
+                    <h2>Academic journey &amp; <em>foundations.</em></h2>
+                    <p class="section-note">
+                        Consistent academic growth alongside hands-on engineering across autonomous university coursework and residential schooling.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item current js-timeline">
+                        <span class="timeline-year">2025 – Present (Expected 2029)</span>
+                        <h3>B.E. in Computer Science and Engineering</h3>
+                        <p>P.E.S. College of Engineering (PESCE), Mandya — Autonomous NAAC Grade A institution affiliated with VTU. Currently in 2nd Year, 3rd Semester.</p>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">2nd Sem SGPA: 8.15</span>
+                            <span class="timeline-tag">1st Sem SGPA: 7.60</span>
+                            <span class="timeline-tag">3rd Semester Ongoing</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item js-timeline">
+                        <span class="timeline-year">2023 – 2024</span>
+                        <h3>Self-Directed Engineering &amp; Prototyping</h3>
+                        <p>Dedicated independent study in software development, embedded microcontrollers, web architectures, and intelligent systems.</p>
+                    </div>
+
+                    <div class="timeline-item js-timeline">
+                        <span class="timeline-year">2016 – 2023</span>
+                        <h3>Senior Secondary &amp; Secondary (Class 6 – 12, CBSE)</h3>
+                        <p>Jawahar Navodaya Vidyalaya (JNV), Mandya — 7 years of residential schooling emphasizing academics, teamwork, and discipline.</p>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">Class 12: 80.4%</span>
+                            <span class="timeline-tag">Class 10: 94.6%</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item js-timeline">
+                        <span class="timeline-year">2014 – 2016</span>
+                        <h3>Foundational Schooling (Class 4 – 5, CBSE)</h3>
+                        <p>Kendriya Vidyalaya (KV), Mandya — Built foundational skills in mathematics, science, and communication.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-band">
+        <div class="section-shell contact-section">
+            <div>
+                <span class="eyebrow">06 / Contact</span>
+                <h2>Let's connect &amp; build <em>something meaningful.</em></h2>
+                <p class="contact-copy">
+                    Available for software engineering internships, technical collaborations, and campus placement readiness reviews.
+                </p>
+                <div class="contact-actions">
+                    <a class="button button-light" href="Chandan_B_K_Resume.pdf" target="_blank" rel="noopener noreferrer">Download ATS Resume (PDF)</a>
+                    <a class="button button-outline-light" href="mailto:chandanbk2305@gmail.com">Send Email</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-row">
+                    <span>Email</span>
+                    <a href="mailto:chandanbk2305@gmail.com">chandanbk2305@gmail.com</a>
+                </div>
+                <div class="contact-row">
+                    <span>GitHub</span>
+                    <a href="https://github.com/chandan-bk" target="_blank" rel="noopener noreferrer">github.com/chandan-bk</a>
+                </div>
+                <div class="contact-row">
+                    <span>LinkedIn</span>
+                    <a href="https://linkedin.com/in/chandan-bk" target="_blank" rel="noopener noreferrer">linkedin.com/in/chandan-bk</a>
+                </div>
+                <div class="contact-row">
+                    <span>Location</span>
+                    <span style="color: #ffffff; text-transform: none; letter-spacing: 0;">Mandya, Karnataka, India</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="section-shell site-footer">
+        <span>Chandan B K · B.E. CSE (3rd Semester) · P.E.S. College of Engineering, Mandya</span>
+        <span>Updated December 2026</span>
+    </footer>
+
+    <!-- GSAP + ScrollTrigger (Progressive Enhancement) -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script>
+        (function () {
+            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            const hasGsap = typeof window.gsap !== "undefined";
+
+            if (hasGsap && !prefersReducedMotion) {
+                gsap.registerPlugin(ScrollTrigger);
+
+                // 1. Staggered Hero Entrance
+                const heroTl = gsap.timeline({ defaults: { ease: "power3.out", duration: 0.72 } });
+                heroTl
+                    .from(".js-hero", { y: 26, opacity: 0, stagger: 0.1, clearProps: "transform,opacity" })
+                    .from(".js-hero-visual", { y: 24, scale: 0.96, opacity: 0, duration: 0.8, clearProps: "transform,opacity" }, "-=0.45")
+                    .from(".js-fact", { y: 18, opacity: 0, stagger: 0.08, duration: 0.55, clearProps: "transform,opacity" }, "-=0.35");
+
+                // 2. Scroll-triggered section reveals
+                gsap.utils.toArray(".js-reveal").forEach((el) => {
+                    gsap.from(el, {
+                        y: 26,
+                        opacity: 0,
+                        duration: 0.7,
+                        ease: "power2.out",
+                        clearProps: "transform,opacity",
+                        scrollTrigger: {
+                            trigger: el,
+                            start: "top 86%",
+                            once: true
+                        }
+                    });
+                });
+
+                gsap.from(".js-skill", {
+                    y: 28,
+                    opacity: 0,
+                    duration: 0.65,
+                    stagger: 0.1,
+                    ease: "power2.out",
+                    clearProps: "transform,opacity",
+                    scrollTrigger: {
+                        trigger: ".skills-grid",
+                        start: "top 84%",
+                        once: true
+                    }
+                });
+
+                gsap.from(".js-project", {
+                    y: 30,
+                    opacity: 0,
+                    duration: 0.65,
+                    stagger: 0.08,
+                    ease: "power2.out",
+                    clearProps: "transform,opacity",
+                    scrollTrigger: {
+                        trigger: ".projects-grid",
+                        start: "top 84%",
+                        once: true
+                    }
+                });
+
+                gsap.from(".js-hack", {
+                    y: 24,
+                    opacity: 0,
+                    duration: 0.58,
+                    stagger: 0.08,
+                    ease: "power2.out",
+                    clearProps: "transform,opacity",
+                    scrollTrigger: {
+                        trigger: ".hackathon-grid",
+                        start: "top 85%",
+                        once: true
+                    }
+                });
+
+                gsap.from(".js-timeline", {
+                    x: -20,
+                    opacity: 0,
+                    duration: 0.6,
+                    stagger: 0.12,
+                    ease: "power2.out",
+                    clearProps: "transform,opacity",
+                    scrollTrigger: {
+                        trigger: ".timeline",
+                        start: "top 85%",
+                        once: true
+                    }
+                });
+            }
+
+            // 3. Project Category Filtering (with smooth GSAP re-entry)
+            const filterButtons = document.querySelectorAll(".filter-btn");
+            const projectCards = document.querySelectorAll(".js-project");
+
+            filterButtons.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const filter = btn.getAttribute("data-filter");
+                    filterButtons.forEach((b) => b.classList.remove("active"));
+                    btn.classList.add("active");
+
+                    const visibleCards = [];
+                    projectCards.forEach((card) => {
+                        const categories = (card.getAttribute("data-category") || "").split(/\s+/);
+                        const match = filter === "all" || categories.includes(filter);
+                        if (match) {
+                            card.classList.remove("is-hidden");
+                            visibleCards.push(card);
+                        } else {
+                            card.classList.add("is-hidden");
+                        }
+                    });
+
+                    if (hasGsap && !prefersReducedMotion && visibleCards.length > 0) {
+                        gsap.fromTo(
+                            visibleCards,
+                            { y: 16, opacity: 0 },
+                            { y: 0, opacity: 1, duration: 0.4, stagger: 0.06, ease: "power2.out", clearProps: "transform,opacity" }
+                        );
+                    }
+                });
+            });
+        })();
+    </script>
 </body>
 </html>

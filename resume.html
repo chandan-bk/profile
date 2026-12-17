@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandan B K — Resume (Dec 2026)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 8mm 11mm;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px 48px;
+            background: #eef2ef;
+            color: #151e1a;
+            font-family: "Inter", "Segoe UI", Arial, sans-serif;
+            font-size: 8.9pt;
+            line-height: 1.33;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .toolbar {
+            max-width: 210mm;
+            margin: 0 auto 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .toolbar-group {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            border: 1px solid #c6d5cc;
+            background: #ffffff;
+            color: #151e1a;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: #176044;
+            border-color: #176044;
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background: #0e3f2d;
+        }
+
+        .sheet {
+            width: 210mm;
+            min-height: 277mm;
+            margin: 0 auto;
+            padding: 11mm 13mm;
+            background: #ffffff;
+            box-shadow: 0 10px 30px rgba(19, 32, 27, 0.12);
+        }
+
+        header.resume-header {
+            border-bottom: 2px solid #176044;
+            padding-bottom: 5px;
+            margin-bottom: 7px;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 18.5pt;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #10201a;
+        }
+
+        .tagline {
+            font-size: 9pt;
+            font-weight: 600;
+            color: #176044;
+        }
+
+        .contact-line {
+            margin-top: 3px;
+            font-size: 8.1pt;
+            color: #3e4e47;
+            white-space: nowrap;
+        }
+
+        .contact-line a {
+            color: #176044;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .sep {
+            margin: 0 4px;
+            color: #8ea198;
+        }
+
+        section {
+            margin-bottom: 6.5px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            margin: 0 0 4px;
+            padding-bottom: 2px;
+            border-bottom: 1px solid #cbd8d0;
+            color: #176044;
+            font-size: 9pt;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        p.summary {
+            margin: 0;
+            color: #26332e;
+        }
+
+        .edu-row,
+        .proj-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .edu-item {
+            margin-bottom: 3.5px;
+        }
+
+        .edu-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .bold {
+            font-weight: 700;
+            color: #10201a;
+        }
+
+        .muted {
+            color: #4d5f57;
+            font-size: 8.3pt;
+        }
+
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .skills-table td {
+            padding: 1px 0;
+            vertical-align: top;
+        }
+
+        .skills-table td.skill-cat {
+            width: 136px;
+            font-weight: 700;
+            color: #10201a;
+        }
+
+        .proj-item {
+            margin-bottom: 5px;
+        }
+
+        .proj-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .proj-title {
+            font-weight: 700;
+            color: #10201a;
+        }
+
+        .proj-stack {
+            font-weight: 500;
+            color: #44574f;
+            font-size: 8.1pt;
+        }
+
+        .proj-link {
+            color: #176044;
+            font-size: 8.1pt;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        ul.bullets {
+            margin: 1.5px 0 0 14px;
+            padding: 0;
+        }
+
+        ul.bullets li {
+            margin-bottom: 1px;
+            color: #24302b;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px 18px;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: #ffffff;
+            }
+            .toolbar {
+                display: none !important;
+            }
+            .sheet {
+                width: 100%;
+                min-height: auto;
+                padding: 0;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <div class="toolbar-group">
+            <a class="btn" href="index.html">← Back to Portfolio</a>
+        </div>
+        <div class="toolbar-group">
+            <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save as PDF</button>
+        </div>
+    </div>
+
+    <main class="sheet">
+        <header class="resume-header">
+            <div class="header-top">
+                <h1>CHANDAN B K</h1>
+                <span class="tagline">B.E. Computer Science &amp; Engineering · Full-Stack, IoT &amp; Applied AI</span>
+            </div>
+            <div class="contact-line">
+                Mandya, Karnataka, India
+                <span class="sep">|</span>
+                <a href="mailto:chandanbk2305@gmail.com">chandanbk2305@gmail.com</a>
+                <span class="sep">|</span>
+                <a href="https://github.com/chandan-bk" target="_blank" rel="noopener noreferrer">github.com/chandan-bk</a>
+                <span class="sep">|</span>
+                <a href="https://linkedin.com/in/chandan-bk" target="_blank" rel="noopener noreferrer">linkedin.com/in/chandan-bk</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Career Summary</h2>
+            <p class="summary">
+                Second-year (3rd Semester) B.E. Computer Science and Engineering undergraduate at P.E.S. College of Engineering, Mandya with hands-on experience building full-stack web platforms, real-time IoT telemetry pipelines, and deterministic applied AI tools across five hackathons and engineering capstones. Seeking software engineering internship and career-readiness opportunities.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="edu-item">
+                <div class="edu-row">
+                    <span><span class="bold">P.E.S. College of Engineering (PESCE), Mandya</span> — B.E. in Computer Science &amp; Engineering</span>
+                    <span class="muted">2025 – 2029 (3rd Sem)</span>
+                </div>
+                <div class="muted">VTU Autonomous Institution (NAAC Grade A) · 2nd Semester SGPA: <strong>8.15</strong> · 1st Semester SGPA: <strong>7.60</strong></div>
+            </div>
+            <div class="edu-item">
+                <div class="edu-row">
+                    <span><span class="bold">Jawahar Navodaya Vidyalaya (JNV), Mandya</span> — CBSE Class XII &amp; Class X</span>
+                    <span class="muted">2016 – 2023</span>
+                </div>
+                <div class="muted">Class XII Percentage: <strong>80.4%</strong> · Class X Percentage: <strong>94.6%</strong> (Residential Schooling)</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <table class="skills-table">
+                <tr>
+                    <td class="skill-cat">Languages:</td>
+                    <td>Python, TypeScript, JavaScript, C, Java (OOP), SQL, HTML5, CSS3</td>
+                </tr>
+                <tr>
+                    <td class="skill-cat">Frontend &amp; Viz:</td>
+                    <td>React, Next.js, Tailwind CSS, Three.js, Leaflet / OpenStreetMap, Recharts, React Flow</td>
+                </tr>
+                <tr>
+                    <td class="skill-cat">Backend &amp; Databases:</td>
+                    <td>FastAPI, Node.js, Express, Socket.IO, Supabase (PostgreSQL, Auth, RLS), MongoDB (Time-Series), SQLite, DuckDB-WASM</td>
+                </tr>
+                <tr>
+                    <td class="skill-cat">IoT, AI &amp; Tooling:</td>
+                    <td>ESP32 / Arduino, MQTT (Mosquitto), WebSerial, Google Gemini AI, Scikit-Learn, SentenceTransformers, NetworkX, Docker, Git</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Engineering Projects</h2>
+
+            <div class="proj-item">
+                <div class="proj-header">
+                    <span><span class="proj-title">TruthGraph / ForwardGraph</span> <span class="proj-stack">| FastAPI, Next.js, React Flow, Indic SBERT, NetworkX, Gemini AI</span></span>
+                    <span class="proj-link">Dec 2026 · github.com/chandan-bk/forwardgraph</span>
+                </div>
+                <ul class="bullets">
+                    <li>Built a deterministic mutation-aware public notice &amp; digital evidence auditor (HACKFIZZ 1.0 &amp; Frozen Ideas) detecting subtle date, fee, and phishing URL tampering across English and Kannada forwards without relying on LLMs for truth verdicts.</li>
+                    <li>Engineered NetworkX lineage graphs, live WhatsApp webhook relays (Meta Cloud API &amp; Twilio), and bilingual EN/KN counter-notice cards with validated QR codes.</li>
+                </ul>
+            </div>
+
+            <div class="proj-item">
+                <div class="proj-header">
+                    <span><span class="proj-title">SewerGuard (PipeWay Sewer Scout)</span> <span class="proj-stack">| Next.js, FastAPI, PostgreSQL, Mosquitto MQTT, ESP32, Docker</span></span>
+                    <span class="proj-link">Dec 2026 · github.com/chandan-bk/SewerGuard</span>
+                </div>
+                <ul class="bullets">
+                    <li>Developed a SCADA-inspired robotic sewer inspection &amp; hazard monitoring platform streaming H₂S, CH₄, and CO telemetry over MQTT and FastAPI WebSockets with strict Simulation vs. Live Hardware database isolation and deterministic safety alerts.</li>
+                </ul>
+            </div>
+
+            <div class="proj-item">
+                <div class="proj-header">
+                    <span><span class="proj-title">CivicSignal</span> <span class="proj-stack">| Next.js, TypeScript, Supabase (PostgreSQL/RLS), Gemini AI, Leaflet, Recharts</span></span>
+                    <span class="proj-link">Dec 2026 · github.com/chandan-bk/CivicSignal</span>
+                </div>
+                <ul class="bullets">
+                    <li>Built an AI-powered civic intelligence platform combining a 4-step citizen reporting portal, Gemini multimodal severity scoring with manual authority overrides, Haversine + text duplicate detection, and a clustered OpenStreetMap dashboard.</li>
+                </ul>
+            </div>
+
+            <div class="proj-item">
+                <div class="proj-header">
+                    <span><span class="proj-title">WattWise</span> <span class="proj-stack">| React, Node.js, Express, Socket.IO, MongoDB, FastAPI, Scikit-Learn</span></span>
+                    <span class="proj-link">Dec 2026 · github.com/chandan-bk/wattwise</span>
+                </div>
+                <ul class="bullets">
+                    <li>Engineered a smart electricity &amp; power-quality intelligence monorepo featuring NILM appliance disaggregation, IsolationForest night phantom-load detection, BESCOM tariff slab tracking, What-If simulators, and one-click PDF energy audits.</li>
+                </ul>
+            </div>
+
+            <div class="proj-item">
+                <div class="proj-header">
+                    <span><span class="proj-title">VajraOps</span> <span class="proj-stack">| React, TypeScript, Vite, DuckDB-WASM, IndexedDB, WebSerial, Leaflet</span></span>
+                    <span class="proj-link">Dec 2026 · github.com/chandan-bk/VajraOps</span>
+                </div>
+                <ul class="bullets">
+                    <li>Created an offline-first tactical corridor command &amp; logistics tool executing in-browser DuckDB-WASM SQL analytics, IndexedDB driver sync, and WebSerial hardware telemetry integration for disconnected environments.</li>
+                </ul>
+            </div>
+
+            <div class="proj-item">
+                <div class="proj-header">
+                    <span><span class="proj-title">Monza F1 IoT Simulator &amp; AICTE OneView &amp; EcoCycle</span> <span class="proj-stack">| Three.js, WebSockets, React, TypeScript, Supabase</span></span>
+                    <span class="proj-link">Oct – Nov 2026</span>
+                </div>
+                <ul class="bullets">
+                    <li>Built a 20 Hz 3D WebGL Monza race-engineering simulator with Explainable AI telemetry (Nov 2026), an SIH 2026 inter-bureau complaint overlap detector (<em>AICTE OneView</em>), and a live e-waste pickup locator (<em>ecocycle-beryl.vercel.app</em>).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Hackathons &amp; Core Coursework</h2>
+            <div class="two-col">
+                <div>
+                    <ul class="bullets">
+                        <li><strong>HACKFIZZ 1.0 &amp; Frozen Ideas (Dec 2026):</strong> TruthGraph / ForwardGraph</li>
+                        <li><strong>IGNITE 2.0 (Dec 2026):</strong> SewerGuard ESP32 IoT SCADA Suite</li>
+                        <li><strong>ANVESH PESCE (Dec 2026):</strong> VajraOps Offline Corridor Command</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="bullets">
+                        <li><strong>Smart India Hackathon 2026:</strong> AICTE OneView Overlap Engine</li>
+                        <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, OOP with Java, C Programming Lab, Digital Systems</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
